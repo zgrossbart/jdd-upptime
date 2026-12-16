@@ -5,10 +5,10 @@
     "icon": "https://jsondiff.com/favicon.ico",
     "slug": "json-diff",
     "status": "down",
-    "uptime": "99.50%",
-    "uptimeDay": "99.65%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.78%",
+    "uptime": "99.49%",
+    "uptimeDay": "97.89%",
+    "uptimeWeek": "99.70%",
+    "uptimeMonth": "99.73%",
     "uptimeYear": "97.87%",
     "time": 359,
     "timeDay": 223,
@@ -62,7 +62,7 @@
       "2026-10-18": 118,
       "2026-11-05": 486,
       "2026-11-26": 89,
-      "2026-12-16": 5
+      "2026-12-16": 30
     }
   },
   {
@@ -72,10 +72,10 @@
     "slug": "json-diff-base",
     "status": "down",
     "uptime": "99.51%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.81%",
-    "uptimeYear": "97.92%",
+    "uptimeDay": "98.22%",
+    "uptimeWeek": "99.75%",
+    "uptimeMonth": "99.75%",
+    "uptimeYear": "97.91%",
     "time": 344,
     "timeDay": 225,
     "timeWeek": 268,
@@ -127,7 +127,7 @@
       "2026-10-18": 113,
       "2026-11-05": 481,
       "2026-11-26": 85,
-      "2026-12-16": 0
+      "2026-12-16": 26
     }
   }
 ]
