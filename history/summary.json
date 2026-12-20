@@ -4,19 +4,19 @@
     "url": "https://www.jsondiff.com",
     "icon": "https://jsondiff.com/favicon.ico",
     "slug": "json-diff",
-    "status": "up",
+    "status": "down",
     "uptime": "99.48%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "94.59%",
-    "uptimeMonth": "98.55%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "94.54%",
+    "uptimeMonth": "98.54%",
     "uptimeYear": "97.81%",
     "time": 358,
     "timeDay": 209,
     "timeWeek": 234,
-    "timeMonth": 260,
+    "timeMonth": 263,
     "timeYear": 355,
     "dailyMinutesDown": {
-      "2026-06-29": 63,
+      "2026-06-29": 23,
       "2026-06-30": 397,
       "2026-07-01": 590,
       "2026-07-02": 272,
@@ -63,7 +63,8 @@
       "2026-11-05": 486,
       "2026-11-26": 89,
       "2026-12-16": 284,
-      "2026-12-17": 261
+      "2026-12-17": 261,
+      "2026-12-20": 5
     }
   },
   {
@@ -71,19 +72,19 @@
     "url": "https://jsondiff.com",
     "icon": "https://jsondiff.com/favicon.ico",
     "slug": "json-diff-base",
-    "status": "up",
+    "status": "down",
     "uptime": "99.49%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "94.69%",
     "uptimeMonth": "98.58%",
     "uptimeYear": "97.83%",
     "time": 343,
     "timeDay": 190,
     "timeWeek": 235,
-    "timeMonth": 258,
+    "timeMonth": 259,
     "timeYear": 338,
     "dailyMinutesDown": {
-      "2026-06-28": 57,
+      "2026-06-28": 29,
       "2026-06-29": 265,
       "2026-06-30": 397,
       "2026-07-01": 585,
@@ -129,7 +130,8 @@
       "2026-11-05": 481,
       "2026-11-26": 85,
       "2026-12-16": 279,
-      "2026-12-17": 256
+      "2026-12-17": 256,
+      "2026-12-20": 0
     }
   }
 ]
